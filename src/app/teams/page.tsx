@@ -23,6 +23,7 @@ import NigelGolec from "../assets/headshots-new/Nigel_Golec.jpg";
 import EhinomenItua from "../assets/headshots-new/ehi_2026.jpg";
 import TakuyaHaji from "../assets/headshots-new/takuya_2026.jpg";
 import LeiaChen from "../assets/headshots-new/leia_2026.jpg";
+import DerekWei from "../assets/headshots-new/derek_2026.jpg";
 import OwenGill from "../assets/headshots-new/OwenGill.png";
 import RetterMa from "../assets/headshots-new/Retter_Ma.png";
 import AndreasMendezCadrin from "../assets/headshots-new/Andreas_Mendez-Cadrin.png";
@@ -66,10 +67,11 @@ const Analytics = [
 
 const Electrical = [
   { imageSrc: AndreasMendezCadrin, name: "Andreas Mendez-Cadrin", description: "Lead", link: "https://www.linkedin.com/in/andreasmendezcadrin/" },
-  { imageSrc: BLANK_PICTURE, name: "Jialong Wei", description: "Lead"},
+  { imageSrc: DerekWei, name: "Derek Wei", description: "Lead", link: "https://www.linkedin.com/in/derek-jialong-wei/" },
   { imageSrc: EhinomenItua, name: "Ehinomen Itua", link: "https://www.linkedin.com/in/ehi-itua/" },
   { imageSrc: TakuyaHaji, name: "Takuya Haji", link: "https://www.linkedin.com/in/takuya-haji/" },
   { imageSrc: LeiaChen, name: "Leia Chen", link: "https://www.linkedin.com/in/leiahjchen/" },
+  
   { imageSrc: OwenGill, name: "Owen Gill", link: "https://www.linkedin.com/in/owen-gill/" },
   { imageSrc: RetterMa, name:"Retter Ma", link: "https://www.linkedin.com/in/retter-ma-03314a2b6/"},
   { imageSrc: PremKhanvilkar, name: "Prem Khanvilkar", link: "https://www.linkedin.com/in/premkhanvilkar14/"},
