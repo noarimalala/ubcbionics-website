@@ -8,32 +8,34 @@ import TeamPhoto from "../assets/team-photo-2.png";
 // -- Admin --
 import SashaSabourin from "../assets/headshots-old/Sasha Sabourin.jpg";
 import JackieChen from "../assets/headshots-new/jackie_2026.jpg";
-import MelanieCheng from "../assets/headshots-old/Melanie Cheng.jpg";
-import SatadruMani from "../assets/headshots-new/satadru_2026.jpg";
+import NaviTatipelli from "../assets/headshots-new/Navi_Tatipelli.jpg";
+import Veronique from "../assets/headshots-new/Veronique_2026.jpg";
 
 // -- Analytics --
 import LeticiaCid from "../assets/headshots-old/Leticia Cid.jpg";
 import AishwaryaJathan from "../assets/headshots-new/aishu_2026.jpg";
 import ThanaphumiKunuthai from "../assets/headshots-new/thanaphumi_2026.jpg";
 import FarrelWahyudi from "../assets/headshots-new/farrel_2026.jpg";
+import SarahYu from "../assets/headshots-new/Sarah_Yu_2026.jpg";
+import NigelGolec from "../assets/headshots-new/Nigel_Golec.jpg";
 
 // -- Electrical --
-import JustinThe from "../assets/headshots-old/Justin The.jpg";
-import NickSantoso from "../assets/headshots-old/Nick Santoso.jpg";
-import ChathilRajamanthree from "../assets/headshots-old/Chathil Rajamanthree.jpg";
-import ElinLee from "../assets/headshots-new/elin_2026.jpg";
-import LucaJones from "../assets/headshots-new/luca_2026.jpg";
 import EhinomenItua from "../assets/headshots-new/ehi_2026.jpg";
 import TakuyaHaji from "../assets/headshots-new/takuya_2026.jpg";
 import LeiaChen from "../assets/headshots-new/leia_2026.jpg";
-import DerekWei from "../assets/headshots-new/derek_2026.jpg";
+import OwenGill from "../assets/headshots-new/OwenGill.png";
+import RetterMa from "../assets/headshots-new/Retter_Ma.png";
+import AndreasMendezCadrin from "../assets/headshots-new/Andreas_Mendez-Cadrin.png";
+import PremKhanvilkar from "../assets/headshots-new/PremKhanvilkar.png";
+import IsabellaTai from "../assets/headshots-new/IsabellaTai.jpg";
 
 // -- Mechanical --
-import TerrenceLeong from "../assets/headshots-old/Terrence Leong.jpg";
-import CorlissChu from "../assets/headshots-new/corliss_2026.jpg";
 import KaylieChen from "../assets/headshots-new/kaylie_2026.jpg";
 import KiwiChen from "../assets/headshots-new/kiwi_2026.jpg";
 import AnnaKoh from "../assets/headshots-new/anna_2026.jpg";
+import AdamWerstiuk from "../assets/headshots-new/Adam_Werstiuk.jpg";
+import MarieElise from "../assets/headshots-new/Marie-Elise_2026.webp";
+import SashaWinerTakabatake from "../assets/headshots-new/Sasha_Winer-Takabatake.png";
 
 // -- Advisors --
 import EmilyFlaschner from "../assets/headshots-old/Emily Flaschner.jpg";
@@ -43,53 +45,45 @@ import FraserDouglas from "../assets/headshots-old/Fraser Douglas.jpg";
 import XiaoliangJin from "../assets/headshots-old/Xiaoliang Jin.jpg";
 
 const Captains = [
-  { imageSrc: SashaSabourin, name: "Sasha Sabourin", description: "Co-Captain" },
+  { imageSrc: SashaSabourin, name: "Sasha Sabourin", description: "Co-Captain", link: "https://www.linkedin.com/in/sasha-sabourin/" },
   { imageSrc: JackieChen, name: "Jackie Chen", description: "Co-Captain", link: "https://www.linkedin.com/in/jackielchen", bio: "I like cars" },
 ];
 
 const Admin = [
-  { imageSrc: MelanieCheng, name: "Melanie Cheng", description: "Lead" },
+  { imageSrc: NaviTatipelli, name: "Vaishnavi Tatipelli", description: "Lead", link: "https://www.linkedin.com/in/vaishnavi-tatipelli-814048189/" },
   { imageSrc: BLANK_PICTURE, name: "Joshua Wong", link: "www.linkedin.com/in/joshuaw9/" },
-  { imageSrc: BLANK_PICTURE, name: "Sofya Fefelova", bio: "I have a corgi named Maily" },
-  { imageSrc: BLANK_PICTURE, name: "Rachel Peng" },
-  { imageSrc: BLANK_PICTURE, name: "Vaishnavi Tatipelli" },
-  { imageSrc: SatadruMani, name: "Satadru Mani" },
+  { imageSrc: Veronique, name: "Véronique Razafimiandrisoa", link: "https://www.linkedin.com/in/noarimalala/" },
 ];
 
 const Analytics = [
   { imageSrc: LeticiaCid, name: "Leticia Cid", description: "Lead", link: "https://www.linkedin.com/in/leticia-cid/", bio: "I like brains and computers (and puffins)" },
-  { imageSrc: BLANK_PICTURE, name: "Daniel Zhang" },
-  { imageSrc: AishwaryaJathan, name: "Aishwarya Jathan" },
-  { imageSrc: BLANK_PICTURE, name: "Sarah Yu" },
-  { imageSrc: BLANK_PICTURE, name: "Nigel Golec" },
-  { imageSrc: ThanaphumiKunuthai, name: "Thanaphumi Kunuthai" },
-  { imageSrc: FarrelWahyudi, name: "Farrel Wahyudi" },
+  { imageSrc: SarahYu, name: "Sarah Yu", description: "Lead", link: "https://www.linkedin.com/in/sarahjxyu/" },
+  { imageSrc: AishwaryaJathan, name: "Aishwarya Jathan", link:"https://www.linkedin.com/in/aishwarya-aishu-jathan-398740304/" },
+  { imageSrc: NigelGolec, name: "Nigel Golec" },
+  { imageSrc: ThanaphumiKunuthai, name: "Thanaphumi Kunuthai", link: "https://www.linkedin.com/in/thanaphumi-kunuthai/" },
+  { imageSrc: FarrelWahyudi, name: "Farrel Wahyudi", link: "https://www.linkedin.com/in/farrel-aryo-wahyudi-645133205/" },
 ];
 
 const Electrical = [
-  { imageSrc: JustinThe, name: "Justin The", description: "Lead", link: "https://www.linkedin.com/in/justinthe/", bio: "I like fish" },
-  { imageSrc: ChathilRajamanthree, name: "Chathil Rajamanthree", description: "Lead", link: "https://www.linkedin.com/in/chathilrajaman3/", bio: "I like electrons" },
-  { imageSrc: LucaJones, name: "Luca Jones", description: "Lead" },
-  { imageSrc: NickSantoso, name: "Nicholas Santoso", link: "https://www.linkedin.com/in/nicholas-c-santoso/", bio: "I can squat more than I can deadlift" },
-  { imageSrc: BLANK_PICTURE, name: "Krisha Iquin", link: "https://www.linkedin.com/in/krishaiquin/", bio: "I like cool tech and I cannot lie, with microchips making my spirits fly high!" },
-  { imageSrc: ElinLee, name: "Elin Lee", link: "https://www.linkedin.com/in/elin-lee-a44859208/", bio: "I like doggies" },
-  { imageSrc: BLANK_PICTURE, name: "Andreas Mendez-Cadrin" },
-  { imageSrc: BLANK_PICTURE, name: "Richard Zhang" },
-  { imageSrc: EhinomenItua, name: "Ehinomen Itua" },
-  { imageSrc: TakuyaHaji, name: "Takuya Haji" },
-  { imageSrc: BLANK_PICTURE, name: "Ekam Kooner" },
-  { imageSrc: LeiaChen, name: "Leia Chen" },
-  { imageSrc: DerekWei, name: "Derek Wei" },
-  { imageSrc: BLANK_PICTURE, name: "Owen Gill" },
+  { imageSrc: AndreasMendezCadrin, name: "Andreas Mendez-Cadrin", description: "Lead", link: "https://www.linkedin.com/in/andreasmendezcadrin/" },
+  { imageSrc: BLANK_PICTURE, name: "Jialong Wei", description: "Lead"},
+  { imageSrc: EhinomenItua, name: "Ehinomen Itua", link: "https://www.linkedin.com/in/ehi-itua/" },
+  { imageSrc: TakuyaHaji, name: "Takuya Haji", link: "https://www.linkedin.com/in/takuya-haji/" },
+  { imageSrc: LeiaChen, name: "Leia Chen", link: "https://www.linkedin.com/in/leiahjchen/" },
+  { imageSrc: OwenGill, name: "Owen Gill", link: "https://www.linkedin.com/in/owen-gill/" },
+  { imageSrc: RetterMa, name:"Retter Ma", link: "https://www.linkedin.com/in/retter-ma-03314a2b6/"},
+  { imageSrc: PremKhanvilkar, name: "Prem Khanvilkar", link: "https://www.linkedin.com/in/premkhanvilkar14/"},
+  { imageSrc: IsabellaTai, name: "Isabella Tai", link: "https://www.linkedin.com/in/isabellatai/" },
 ];
 
 const Mechanical = [
-  { imageSrc: TerrenceLeong, name: "Terrence Leong", description: "Lead", link: "", bio: "" },
-  { imageSrc: CorlissChu, name: "Corliss Chu", link: "https://www.linkedin.com/in/corlisschu/" },
-  { imageSrc: KiwiChen, name: "Kiwi Chen", link: "https://www.linkedin.com/in/kiwichen", bio: "I like Gundam and volleyball" },
-  { imageSrc: KaylieChen, name: "Kaylie Chen", link: "https://www.linkedin.com/in/kayliecjy", bio: "I am a matcha latte enthusiast" },
+  { imageSrc: KiwiChen, name: "Kiwi Chen", description: "Lead", link: "https://www.linkedin.com/in/kiwichen", bio: "I like Gundam and volleyball" },
+  { imageSrc: KaylieChen, name: "Kaylie Chen", description: "Lead", link: "https://www.linkedin.com/in/kayliecjy", bio: "I am a matcha latte enthusiast" },
   { imageSrc: AnnaKoh, name: "Anna Koh", link: "https://www.linkedin.com/in/annakoh15/", bio: "I like skiing" },
-  { imageSrc: BLANK_PICTURE, name: "Adam Werstiuk" },
+  { imageSrc: AdamWerstiuk, name: "Adam Werstiuk", link: "https://www.linkedin.com/in/adamwerstiuk/" },
+  { imageSrc: BLANK_PICTURE, name: "Mayth Al-Rifai"},
+  { imageSrc: SashaWinerTakabatake, name: "Sasha Winer-Takabatake", link: "https://www.linkedin.com/in/sasha-winer-takabatake-644608383/" },
+  { imageSrc: MarieElise, name: "Marie-Elise Cernelev" },
 ];
 
 const Advisors = [
